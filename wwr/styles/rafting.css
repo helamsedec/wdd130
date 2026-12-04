@@ -436,6 +436,8 @@ nav a {
 }
 
 .grid-card {
+    display: flex;
+    flex-direction: column;
     text-align: center;
 }
 
@@ -445,4 +447,12 @@ nav a {
     height: 260px;
     object-fit: cover;
     border-radius: 6px;
+}
+
+.grid-card h2 {
+    margin-top: 12px;
+}
+
+.grid-card p {
+    margin-top: 8px;
 }
